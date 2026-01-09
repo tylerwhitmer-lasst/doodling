@@ -1,0 +1,28 @@
+# Core dependencies
+requests>=2.31.0
+httpx>=0.25.0
+python-dotenv>=1.0.0
+
+# Document handling
+PyPDF2>=3.0.0
+python-docx>=1.0.0
+
+# Data processing
+pandas>=2.1.0
+
+# CLI
+click>=8.1.0
+rich>=13.5.0
+
+# API clients
+courtlistener-api>=0.1.0
+
+# Google APIs (for NotebookLM)
+google-auth>=2.23.0
+google-auth-oauthlib>=1.1.0
+google-auth-httplib2>=0.1.1
+google-api-python-client>=2.100.0
+
+# Utilities
+tqdm>=4.66.0
+tenacity>=8.2.0
